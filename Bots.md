@@ -1,9 +1,9 @@
 # доступные боты
-- [bot0](/wiki/bots/bot0)
-- [bot1](/wiki/bots/bot1)
-- [bot2](/wiki/bots/bot2)
-- [bot3](/wiki/bots/bot3)
-- [bot4](/wiki/bots/bot4)
-- [bot7](/wiki/bots/bot7)
-- [bot9](/wiki/bots/bot9) - автоматическия прокачивалка мульта в зависимости от его [типа](/wiki/Acc_Types)
+- [bot0](/wiki/bots/bot0) - сейвер
+- [bot1](/wiki/bots/bot1) - пересейвер больших мультов с несколькими планетами
+- [bot2](/wiki/bots/bot2) - файлы кода есть, но надо разобраться, непонятно
+- [bot3](/wiki/bots/bot3) - не реализован
+- [bot4](/wiki/bots/bot4) - снятие ресов владельцем с аккаунта (_нужен пересмотр_)
+- [bot7](/wiki/bots/bot7) - не реализован 
+- [bot9](/wiki/bots/bot9) - автоматическия прокачивалка командира в зависимости от его [типа](/wiki/Acc_Types)
 
