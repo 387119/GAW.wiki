@@ -1,3 +1,3 @@
 # GAW Home
-- [Боты](Bots.md)
+- [Боты](Bots)
 
