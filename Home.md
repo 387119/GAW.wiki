@@ -1,3 +1,3 @@
-Welcome to Wiki!
-[Боты](Bots.md)
+# GAW Home
+- [Боты](Bots.md)
 
