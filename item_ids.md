@@ -1,7 +1,4 @@
-<WRAP center round help 60%>
-[[http://slnat.com/gaw/gopen.php]] Активация шмоток
-</WRAP> 
-
+# Номера шмоток
 ====== Ускорители ======
 <poem>
 1 - 5 мин 2tm
