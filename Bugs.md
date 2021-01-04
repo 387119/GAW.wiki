@@ -1,6 +1,6 @@
 ====== Нестандартные запросы игрового API ======
-- [[/hack/hack.md]]
-- [[/hack/bugs_login_analize.md]]
+- [some hack](/hack/hack.md)
+- [login bugs](/hack/bugs_login_analize.md)
 
 ===== Рабочие =====
 
