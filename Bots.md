@@ -1,8 +1,9 @@
 # доступные боты
-- [bot0](/bots/bot0.md)
-- [bot1](/bots/bot1.md)
-- [bot2](/bots/bot2.md)
-- [bot3](/bots/bot3.md)
-- [bot4](/bots/bot4.md)
-- [bot7](/bots/bot7.md)
-- [bot9](/bots/bot9.md)
+- [bot0](/wiki/bots/bot0)
+- [bot1](/wiki/bots/bot1)
+- [bot2](/wiki/bots/bot2)
+- [bot3](/wiki/bots/bot3)
+- [bot4](/wiki/bots/bot4)
+- [bot7](/wiki/bots/bot7)
+- [bot9](/wiki/bots/bot9) - автоматическия прокачивалка мульта в зависимости от его [типа](/wiki/Acc_Types)
+
