@@ -82,7 +82,6 @@ __некоторые умолчания:__
 - nmAccount/getUserList
 - nmAccount/guestReg
 - nmAccount/login
-
 - nmAchievement/getAchievementReward - взять подарок за задание
 - nmAchievement/getActiveAchievements - список заданий
 - nmActive/getActiveDescInfo
@@ -210,7 +209,6 @@ __некоторые умолчания:__
 - nmLogin/leadReg
 - nmLogin/login
 - nmLogin/setMail
-
 - nmMail/collectMail
 - nmMail/deleteCollect
 - nmMail/deleteMail
