@@ -15,9 +15,9 @@
 __некоторые умолчания:__
 - planet_id - mother, (можно поменять чтоб брало текущую активную планету, но думаю лучше оставить просто материнскую)
 
-|raw|Точка|Описание|Параметры|
-|-|-|-|-|
-|+|api_account/auto_login|автологин с хешем пароля|pd: app_key,account_key,device_id,style,account_id,client_id|
+| raw | Точка | Описание | Параметры |
+| - | - | - | - |
+| + | api_account/auto_login | автологин с хешем пароля | pd: app_key,account_key,device_id,style,account_id,client_id |
 |+|api_account/login|логин с незашифрованнім паролем|pd: app_key,acccount,style,psw,device_id,client_key|
 |+|api_account/reg|регистрация логина|pd: app_key,acccount,style,psw,mail,device_id,client_key|
 |-|nmActivity/getActivityList|Список подарков|ex_data:  skip=0,language, limit=0|
