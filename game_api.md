@@ -67,7 +67,7 @@ __некоторые умолчания:__
 |+| nmUser/getUserPlanetList|список планет пользователя|ex_data:  null|
 |-| nmUser/setUserName| |ex_data:  **new_name**|
 |+| nmUser/tick|пинг, каждые 30 сек|ex_data: null|
-
+| | nmUser/getCommander | информация о любом командире "детали в движке игры" |ex_data: **target_id** |
 
 ### Все возможные варианты удалённых запросов
 
